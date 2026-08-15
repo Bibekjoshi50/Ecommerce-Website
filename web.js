@@ -1,49 +1,118 @@
-// Mobile nav toggle
-const hamburger = document.getElementById("hamburger");
-const navLinks = document.getElementById("navLinks");
 
-if (hamburger && navLinks) {
-    hamburger.addEventListener("click", () => {
-        const isOpen = navLinks.classList.toggle("active");
-        hamburger.classList.toggle("active", isOpen);
-        hamburger.setAttribute("aria-expanded", isOpen);
-    });
+let card = document.querySelector(".trend");
+let card2 = document.getElementById("trendSec");
+let about = document.querySelector(".about");
+let contact = document.querySelector(".contact");
 
-    // Close menu after tapping a link (mobile)
-    navLinks.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-            navLinks.classList.remove("active");
-            hamburger.classList.remove("active");
-            hamburger.setAttribute("aria-expanded", "false");
-        });
-    });
+
+console.log(card);
+let blog = document.querySelector(".trends");
+let mainPage = document.querySelector(".main");
+
+function homes(){
+    mainPage.style.display="flex";
+    card.style.display="block";
+    card2.style.display="block";
+    blog.style.display="block";
+   about.style.display="none"
+
+
+    
+document.getElementById("blog").style.color="black";
+document.getElementById("home").style.color="rgb(2, 173, 173)";
+document.getElementById("shop").style.color="black";
+document.getElementById("contact").style.color="black";
+document.getElementById("about").style.color="black"
+
+
+}
+function shops(){
+mainPage.style.display="none";
+blog.style.display="none";
+about.style.display="none"
+card.style.display="block";
+card2.style.display="block";
+
+ 
+document.getElementById("blog").style.color="black";
+document.getElementById("home").style.color="black";
+document.getElementById("shop").style.color="rgb(2, 173, 173)";
+document.getElementById("contact").style.color="black";
+document.getElementById("about").style.color="black"
+
+
 }
 
-// Scroll-reveal animation for sections
-const revealEls = document.querySelectorAll(".reveal");
-if ("IntersectionObserver" in window && revealEls.length) {
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.15 });
+function blogs(){
+    mainPage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+   blog.style.display="block";
+   about.style.display="none"
+    
 
-    revealEls.forEach(el => observer.observe(el));
-} else {
-    revealEls.forEach(el => el.classList.add("is-visible"));
+document.getElementById("blog").style.color="rgb(2, 173, 173)";
+document.getElementById("home").style.color="black";
+document.getElementById("shop").style.color="black";
+document.getElementById("contact").style.color="black";
+document.getElementById("about").style.color="black"
+
+ 
+
+
+
 }
 
-// Simple cart counter
-const cartCount = document.querySelector(".cart-count");
-let count = 0;
-document.querySelectorAll(".add-to-cart").forEach(button => {
-    button.addEventListener("click", () => {
-        count += 1;
-        if (cartCount) cartCount.textContent = count;
-        button.textContent = "Added";
-        setTimeout(() => { button.textContent = "Add to cart"; }, 1200);
-    });
-});
+function abouts(){
+    mainPage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+   blog.style.display="none";
+   about.style.display="block"
+
+document.getElementById("blog").style.color="black";
+document.getElementById("home").style.color="black";
+document.getElementById("shop").style.color="black";
+document.getElementById("contact").style.color="black";
+document.getElementById("about").style.color="rgb(2, 173, 173)"
+
+}
+
+function contacts(){
+    mainPage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+   blog.style.display="none";
+   about.style.display="none";
+   contact.style.display="block"
+
+document.getElementById("blog").style.color="black";
+document.getElementById("home").style.color="black";
+document.getElementById("shop").style.color="black";
+document.getElementById("contact").style.color="black";
+document.getElementById("about").style.color="black"
+document.getElementById("contact").style.color="rgb(2, 173, 173)"
+
+}
+
+// cart
+
+function show(img){
+    let newImg = document.getElementById("newImg");
+    console.log(img);
+    newImg.src=img.src;
+
+    mainPage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+   blog.style.display="none";
+   about.style.display="none";
+   contact.style.display="none"
+    document.querySelector(".cart").style.display="flex"
+}
+
+
+function addCart(){
+    alert("Added To Cart");
+    location.reload()
+}
