@@ -245,11 +245,22 @@
                 <h2>Sign Up for NewsLetter</h2>
                 <p>Lorem ipsum dolor sit, amet consectetur Special Offer</p>
             </div>
-            <div class="inp">
-                <input type="text" placeholder="Enter Email Address">
-                <button>Sign Up</button>
-            </div>
-        </div>
+
+    <form action="backend/newsletter.php" method="POST">
+
+        <input 
+            type="email" 
+            name="email" 
+            placeholder="Enter Email Address"
+            required
+        >
+
+        <button type="submit">Sign Up</button>
+
+    </form>
+
+</div>
+        
 
         <!-- Footer -->
 
