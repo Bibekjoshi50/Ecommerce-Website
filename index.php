@@ -258,41 +258,39 @@
         </div>
 
         <!-- Footer -->
-
-        <div class="footer">
-            <div class="Ftext">
-                <h1>Trends</h1>
-                <p>Service</p>
-                <p>Customer</p>
-                <p>Satisfation</p>
-
+        <footer class="site-footer">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a class="footer-logo" href="#" onclick="window.location.reload(); return false;">Trends<span>.</span></a>
+                    <p>Find your style. Explore the latest looks and everyday essentials with Trends.</p>
+                    <div class="footer-socials" aria-label="Developer links">
+                        <a href="https://github.com/BibekJoshi50" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://bibekjoshi50.com.np" target="_blank" rel="noopener noreferrer" aria-label="Bibek Joshi portfolio"><i class="fa-solid fa-globe"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="#" onclick="home(); return false;">Home</a>
+                    <a href="#" onclick="shop(); return false;">Shop</a>
+                    <a href="#" onclick="blog(); return false;">Fashion Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Discover</h3>
+                    <a href="#" onclick="about(); return false;">About Trends</a>
+                    <a href="#" onclick="contact(); return false;">Contact</a>
+                    <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">Back to top</a>
+                </div>
+                <div class="footer-column footer-note">
+                    <h3>Stay in style</h3>
+                    <p>Fresh looks, new arrivals and style inspiration — all in one place.</p>
+                    <span class="footer-highlight"><i class="fa-solid fa-bag-shopping"></i> Your style, your Trends.</span>
+                </div>
             </div>
-            <div class="Ftext">
-                <h3>About US</h3>
-                <p>Adrress : Lorem ipsum dolor sit amet,<br> consectetur adipisicing <br> Perferendis, excepturi alias.
-                </p>
-                <p>Service</p>
-                <p>Customer</p>
-                <p>Satisfation</p>
-
+            <div class="footer-bottom">
+                <p>© 2027 Trends. All rights reserved.</p>
+                <p>Designed &amp; Developed by <a href="https://bibekjoshi50.com.np" target="_blank" rel="noopener noreferrer">Bibek Joshi</a></p>
             </div>
-            <div class="Ftext">
-                <h3>Contect</h3>
-                <p>9989003229</p>
-                <p>Customer</p>
-                <p>Comming up..</p>
-                <p>New Arrival</p>
-
-            </div>
-            <div class="Ftext">
-                <h3>Trending</h3>
-                <p>Service</p>
-                <p>Customer</p>
-                <p>SHops</p>
-                <p></p>
-
-            </div>
-        </div>
+        </footer>
 
 
     </div>
