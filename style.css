@@ -371,3 +371,15 @@ nav ul{
     cursor: pointer;
 
 }
+
+/* Keep the clickable Trends wordmark visually identical to the original logo. */
+nav .logo-link,
+nav .logo-link:visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav .logo-link:hover {
+    color: inherit;
+    text-decoration: none;
+}
