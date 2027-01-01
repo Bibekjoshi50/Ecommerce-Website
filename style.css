@@ -383,3 +383,88 @@ nav .logo-link:hover {
     color: inherit;
     text-decoration: none;
 }
+
+
+/* Trends colour themes */
+:root {
+    --theme-accent: #028383;
+    --theme-accent-strong: #016b6b;
+    --theme-page: #eeeeee;
+    --theme-surface: #ffffff;
+    --theme-text: #222222;
+    --theme-nav: #eeeeee;
+    --theme-footer: #dbdada;
+    --theme-border: rgba(40, 40, 40, 0.16);
+}
+body[data-theme="purple"] {
+    --theme-accent: #7653c8;
+    --theme-accent-strong: #5938a8;
+}
+body[data-theme="rose"] {
+    --theme-accent: #d34f78;
+    --theme-accent-strong: #ad3159;
+}
+body[data-theme="blue"] {
+    --theme-accent: #2878c7;
+    --theme-accent-strong: #185b9b;
+}
+body[data-theme="dark"] {
+    --theme-accent: #35b9ad;
+    --theme-accent-strong: #159589;
+    --theme-page: #171a20;
+    --theme-surface: #242a33;
+    --theme-text: #f2f4f7;
+    --theme-nav: #20252d;
+    --theme-footer: #20252d;
+    --theme-border: rgba(255, 255, 255, 0.12);
+}
+body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+    transition: background-color .25s ease, color .25s ease;
+}
+nav {
+    background-color: var(--theme-nav);
+    box-shadow: 0 2px 8px var(--theme-border);
+}
+nav .logo-link, nav .logo-link:visited { color: inherit; text-decoration: none; }
+nav .logo-link:hover { color: var(--theme-accent); }
+.head span, .heads, ul #home { color: var(--theme-accent); }
+.text button, .txt button, .txt a, .inp button, .form button {
+    background-color: var(--theme-accent);
+}
+.text button:hover, .txt button:hover, .inp button:hover, .form button:hover {
+    background-color: var(--theme-accent-strong);
+}
+.card .crd, .trending, .aboutus, .connectText { background-color: var(--theme-surface); color: var(--theme-text); }
+.footer { background-color: var(--theme-footer); color: var(--theme-text); }
+.aboutText, .contactBanner { background-color: var(--theme-accent-strong); }
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-left: 18px;
+    padding: 9px 12px;
+    border: 1px solid var(--theme-accent);
+    border-radius: 22px;
+    background: transparent;
+    color: var(--theme-accent);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.theme-toggle:hover {
+    background: var(--theme-accent);
+    color: #fff;
+    transform: translateY(-1px);
+}
+body[data-theme="dark"] .card .crd,
+body[data-theme="dark"] .trending,
+body[data-theme="dark"] .aboutus,
+body[data-theme="dark"] .connectText {
+    border: 1px solid var(--theme-border);
+}
+@media (max-width: 700px) {
+    .theme-toggle { margin-left: 8px; padding: 8px 10px; }
+    .theme-toggle span { display: none; }
+}
