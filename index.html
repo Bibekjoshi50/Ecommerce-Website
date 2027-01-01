@@ -20,7 +20,7 @@
     <div class="container">
         <nav>
             <div class="logo">
-                <a href="index.php" class="logo-link" aria-label="Trends home">
+                <a href="./" class="logo-link" aria-label="Trends home">
                     <h1>Trends</h1>
                 </a>
             </div>
@@ -31,7 +31,7 @@
                     <a id="blog" onclick="blog()">Blog</a>
                     <a id="about" onclick=" about()">About</a>
                     <a id="contact" onclick="contact()">Contact</a>
-                    <i onclick="addItem()" class="fa-sharp fa-solid fa-cart-shopping"></i>
+                    <i onclick="addItem()" class="fa-sharp fa-solid fa-cart-shopping"></i>\n                    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Change website colour theme" title="Change website colour theme"><i class="fa-solid fa-palette" aria-hidden="true"></i><span>Theme</span></button>
                 </li>
             </ul>
         </nav>
