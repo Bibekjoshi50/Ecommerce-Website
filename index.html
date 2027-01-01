@@ -20,7 +20,9 @@
     <div class="container">
         <nav>
             <div class="logo">
-                <h1>Trends</h1>
+                <a href="index.php" class="logo-link" aria-label="Trends home">
+                    <h1>Trends</h1>
+                </a>
             </div>
             <ul>
                 <li>
