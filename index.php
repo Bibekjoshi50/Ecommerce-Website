@@ -287,7 +287,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© <span id="footerYear"></span> Trends. All rights reserved.</p>
+                <p>© 2027 Trends. All rights reserved.</p>
                 <p>Designed &amp; Developed by <a href="https://bibekjoshi50.com.np" target="_blank" rel="noopener noreferrer">Bibek Joshi</a></p>
             </div>
         </footer>
