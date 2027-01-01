@@ -137,3 +137,27 @@ function addToCart(){
    alert("Added To Cart");
    location.reload();
 }
+
+// Persisted colour theme switcher for Trends.
+(function () {
+   const themeButton = document.getElementById("themeToggle");
+   if (!themeButton) return;
+
+   const themes = ["teal", "purple", "rose", "blue", "dark"];
+   const savedTheme = localStorage.getItem("trends-theme");
+   let activeTheme = themes.includes(savedTheme) ? savedTheme : "teal";
+
+   function applyTheme(theme) {
+      activeTheme = theme;
+      document.body.dataset.theme = theme;
+      themeButton.setAttribute("aria-label", "Current colour theme: " + theme + ". Click to change theme.");
+      themeButton.title = "Current theme: " + theme + " — click to change";
+   }
+
+   applyTheme(activeTheme);
+   themeButton.addEventListener("click", function () {
+      const nextIndex = (themes.indexOf(activeTheme) + 1) % themes.length;
+      applyTheme(themes[nextIndex]);
+      localStorage.setItem("trends-theme", activeTheme);
+   });
+})();
