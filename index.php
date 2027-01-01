@@ -21,7 +21,7 @@
     <div class="container">
         <nav>
             <div class="logo">
-                <a href="./" class="logo-link" aria-label="Trends home">
+                <a href="#" class="logo-link" aria-label="Refresh Trends page" onclick="window.location.reload(); return false;">
                     <h1>Trends</h1>
                 </a>
             </div>
